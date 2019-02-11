@@ -37,4 +37,6 @@ Process.wait3
 puts $?.exitstatus # => 2
 ```
 
+## More Examples
 
+You can find more sample code under the "examples" directory.
