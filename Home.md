@@ -17,7 +17,6 @@ Note that this is a C extension, and so does require a compiler.
 
 ## Supported Platforms
 
-```
 * Linux
 * FreeBSD
 * OS X
@@ -25,6 +24,7 @@ Note that this is a C extension, and so does require a compiler.
 
 ## Synopsis
 
+```
 require 'proc/wait3'
 
 pid = fork{
