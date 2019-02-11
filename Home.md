@@ -1,0 +1,40 @@
+## Description
+
+The proc-wait3 library adds several new methods to Ruby's `Process` module. These include:
+
+* wait3
+* wait4
+* waitid
+* pause
+* sigsend
+* getrusage
+
+## Installation
+
+gem install proc-wait3
+
+Note that this is a C extension, and so does require a compiler.
+
+## Supported Platforms
+
+```
+* Linux
+* FreeBSD
+* OS X
+* Solaris
+
+## Synopsis
+
+require 'proc/wait3'
+
+pid = fork{
+  sleep 1
+  exit 2
+}
+
+puts Time.now.to_s
+Process.wait3
+puts $?.exitstatus # => 2
+```
+
+
