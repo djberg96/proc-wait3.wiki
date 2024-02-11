@@ -24,7 +24,7 @@ Note that this is a C extension, and so does require a compiler.
 
 ## Synopsis
 
-```
+```ruby
 require 'proc/wait3'
 
 pid = fork{
