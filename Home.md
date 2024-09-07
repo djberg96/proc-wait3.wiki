@@ -8,6 +8,7 @@ The proc-wait3 library adds several new methods to Ruby's `Process` module. Thes
 * pause
 * sigsend
 * getrusage
+* getdtablesize
 
 ## Installation
 
