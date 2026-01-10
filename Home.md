@@ -38,6 +38,21 @@ Process.wait3
 puts $?.exitstatus # => 2
 ```
 
+## Cross-Platform Concerns
+Not all platforms (e.g. MacOS) automatically restart `wait3()` after an `EINTR` so you'll have to do it manually:
+
+```ruby
+begin
+  puts Time.now.to_s
+  Process.wait3
+  puts $?.exitstatus # => 2
+rescue Errno::EINTR
+  retry
+end
+```
+
+As of version 2.1.0 you shouldn't have to do this.
+
 ## More Examples
 
 You can find more sample code under the "examples" directory.
